@@ -8,8 +8,6 @@ This script can be used as a tool to make a query from another python script usi
 
 import os, sys
 
-# using command mkdir
-
 data_interfaces = str(os.popen('python3 /home/user/Get_proyect/Get-info.py list').read())
 
 print(data_interfaces)`
