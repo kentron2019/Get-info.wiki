@@ -1,3 +1,5 @@
+![](https://avatars3.githubusercontent.com/u/49557446?s=460&v=4)
+
 **Welcome to the Get-info wiki!**
 
 This script is to obtain a list of interfaces and their IPs (Private and Wan) in detail or abbreviated. It also provides the type of device operating system installed.
